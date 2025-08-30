@@ -54,7 +54,7 @@ IPL-Analysis-Project/
 
 ## 📹 Video Walkthrough
 A **7+ minute walkthrough video** explains the dashboards and insights.
-(Script available in `presentation/` folder.)
+([Script available in `presentation/` folder.](https://drive.google.com/file/d/1wfxzm0uPMf4EFlGKd-BdZRVFX-_WnKr2/view?usp=sharing))
 
 ---
 
